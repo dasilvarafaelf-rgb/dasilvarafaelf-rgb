@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá 👋
 
-<!--
-**dasilvarafaelf-rgb/dasilvarafaelf-rgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de Ciência da Computação, com grande interesse na área de dados.
 
-Here are some ideas to get you started:
+## Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Python
+- Pandas
+- MySQL
+
+## Atualmente estudando
+
+- IA e LLMs
+
+## Contato
+
+- LinkedIn: www.linkedin.com/in/rafael-felipe-da-silva-2973b4286
